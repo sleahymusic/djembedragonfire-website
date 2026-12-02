@@ -1,13 +1,31 @@
 {
   "updated": "2026-12-01",
   "eyebrow": "Song of the Week",
-  "title": "New Song Spotlight",
+  "title": "Dual Song Spotlight",
   "song": "Auld Lang Syne",
   "artist": "Andrea Bocelli",
   "status": "Coming into the show rotation",
   "description": "This week's spotlight is “Auld Lang Syne” — the centuries-old New Year's closer, sung here by Andrea Bocelli with his signature cathedral warm intimacy. The melody is pure, unhurried and full of longing, turning the familiar farewell into something sacred and golden. In a Djembe set it lands as the night's final, reflective glow: a quiet full-circle moment that sends everyone out warmed from the inside.",
   "songListNote": "Song of the Week — Andrea Bocelli's warm “Auld Lang Syne” (the New Year's anthem) joins the request catalog this week, filed under the Christmas category.",
   "youtubeUrl": "https://www.youtube.com/watch?v=yCOuFxN7v-Y",
+  "features": [
+    {
+      "song": "Auld Lang Syne",
+      "artist": "Andrea Bocelli",
+      "description": "This week's spotlight is “Auld Lang Syne” — the centuries-old New Year's closer, sung here by Andrea Bocelli with his signature cathedral warm intimacy. The melody is pure, unhurried and full of longing, turning the familiar farewell into something sacred and golden. In a Djembe set it lands as the night's final, reflective glow: a quiet full-circle moment that sends everyone out warmed from the inside.",
+      "songListNote": "Song of the Week — Andrea Bocelli's warm “Auld Lang Syne” (the New Year's anthem) joins the request catalog this week, filed under the Christmas category.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=yCOuFxN7v-Y",
+      "videoLabel": "Andrea Bocelli - Auld Lang Syne (A Bocelli Family Christmas)"
+    },
+    {
+      "song": "Must Be Santa",
+      "artist": "Bob Dylan",
+      "description": "The second spotlight this week is Bob Dylan's “Must Be Santa” — the gloriously bonkers polka-rock Christmas romp from Christmas in the Heart. Brass, barroom piano, galloping drums, a singalong chorus and Dylan belting about Santa's reindeer with a grin you can hear. In a Djembe set it's pure high-octane holiday fun: the song that gets everyone stomping and shouting along.",
+      "songListNote": "Second Song of the Week — Bob Dylan's raucous “Must Be Santa” (from Christmas in the Heart) joins the request catalog this week, filed under the Christmas category.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=a8qE6WQmNus",
+      "videoLabel": "Bob Dylan - Must Be Santa (Official Video)"
+    }
+  ],
   "actionLabel": "Browse the full song list",
   "actionHref": "songs.html"
 }
