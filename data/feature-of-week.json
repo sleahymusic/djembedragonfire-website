@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-12-01",
   "eyebrow": "Song of the Week",
   "title": "New Song Spotlight",
-  "song": "Hold My Hand",
-  "artist": "Lady Gaga",
+  "song": "Auld Lang Syne",
+  "artist": "Andrea Bocelli",
   "status": "Coming into the show rotation",
-  "description": "This week's spotlight is Lady Gaga's “Hold My Hand” — the soaring, devotional ballad from Top Gun: Maverick. It opens in whisper-close piano intimacy before building into a huge, wide-open chorus of conviction and hope, the kind that fills a room. In a Djembe set it lands as an emotional peak: vulnerable verses that pull everyone in, then a chorus that feels like an anthem and a release.",
-  "songListNote": "Song of the Week — Lady Gaga's soaring “Hold My Hand” (from Top Gun: Maverick) joins the request catalog this week.",
-  "youtubeUrl": "https://www.youtube.com/watch?v=O2CIAKVTOrc",
+  "description": "This week's spotlight is “Auld Lang Syne” — the centuries-old New Year's closer, sung here by Andrea Bocelli with his signature cathedral warm intimacy. The melody is pure, unhurried and full of longing, turning the familiar farewell into something sacred and golden. In a Djembe set it lands as the night's final, reflective glow: a quiet full-circle moment that sends everyone out warmed from the inside.",
+  "songListNote": "Song of the Week — Andrea Bocelli's warm “Auld Lang Syne” (the New Year's anthem) joins the request catalog this week, filed under the Christmas category.",
+  "youtubeUrl": "https://www.youtube.com/watch?v=yCOuFxN7v-Y",
   "actionLabel": "Browse the full song list",
   "actionHref": "songs.html"
-}
+}

@@ -5,7 +5,6 @@ Autumn Leaves,Eric Clapton,New Songs,melancholy|nostalgia|reflection|halloween,j
 Beautiful Madness,Michael Patrick Kelly,New Songs,joy|celebration|warm,reggae|pop_rock,high
 Blinding Lights,The Weeknd,New Songs,euphoria|motion|nostalgia,synth pop|pop_rock,high
 Breakfast in America,Supertramp,New Songs,bright|nostalgia|optimism,pop_rock,high
-Celeste Aida,Verdi,New Songs,dramatic|theatrical,opera|classical,low
 Con Te Partiro,Andrea Bocelli,New Songs,breakup|theatrical,classical_crossover|opera,low
 El Condor Pasa (If I Could),Simon & Garfunkel,New Songs,intimacy|reflection|airy,folk|soft_rock,low
 Girl from Ipanema,Frank Sinatra,New Songs,intimacy|nostalgia,jazz|standard,low
@@ -13,21 +12,21 @@ Hey Jude,The Beatles,New Songs,devotion|hope,pop_rock|classic_rock,medium
 How Sweet It Is,Michael Buble,New Songs,intimacy|joy|theatrical,showtunes|standards,low
 If You Don't Know Me by Now,Simply Red,New Songs,intimacy|reflection|heartache,soul|pop|ballad,low
 Jolene,Dolly Parton,New Songs,heartache|tension|storytelling,country|classic,medium
-L-O-V-E,Nat King Cole,New Songs,joy|romance,jazz|standard,medium
+L-O-V-E,Nat King Cole,Classical/Broadway/Ballads/Oldies,joy|romance,jazz|standard,medium
 Luck Be a Lady,Frank Sinatra,New Songs,playful|theatrical,showtunes|standards,medium
 Michelle,The Beatles,New Songs,intimacy|romance|nostalgia,pop_rock|ballad,low
 Mr. Blue Sky,Electric Light Orchestra,New Songs,joy|optimism|sunshine,classic_rock|pop_rock,high
 Nature Boy,Nat King Cole,New Songs,intimacy|mystery|reflection,jazz|standards,low
-Sailing,Rod Stewart,New Songs,devotion|melancholy|warm,pop_rock|soft_rock,medium
+Sailing,Rod Stewart,Pop/Rock/EDM,devotion|melancholy|warm,pop_rock|soft_rock,medium
 Sign Your Name,Corneille,New Songs,romance|intimacy|hope,soul|pop_rock|contemporary,medium
 Sister Golden Hair,America,New Songs,nostalgia|romance|warmth,soft_rock|classic_rock,medium
 Songbird,Fleetwood Mac,New Songs,devotion|intimacy|reflection,soft_rock|ballad,low
 Speed of Sound,Coldplay,New Songs,uplift|motion|yearning,alternative rock|britpop|pop rock,medium-high
 Sway (Cha Cha Cha Version),Michael Buble,New Songs,playful|romance,latin_pop|jazz,medium
-T R O U B L E,Travis Tritt,New Songs,playful|confidence,country,medium
+T R O U B L E,Travis Tritt,Country,playful|confidence,country,medium
 The Bare Necessities,The Jungle Book,New Songs,joy|playful,disney|showtunes,medium
 Thriller,Michael Jackson,New Songs,playful|spooky|dance,pop_rock|dance|novelty,high
-Time After Time,Chet Baker,New Songs,intimacy|nostalgia|reflection,jazz|standards,low
+Time After Time,Chet Baker,Classical/Broadway/Ballads/Oldies,intimacy|nostalgia|reflection,jazz|standards,low
 We've Only Just Begun,The Carpenters,New Songs,devotion|nostalgia,ballad|soft_rock,low
 Witch Doctor,David Seville,New Songs,joy|nostalgia|playful|halloween,novelty|oldies,high
 All About Tonight,Blake Shelton,Country,neutral,country,medium
@@ -36,7 +35,7 @@ All My Friends Say,Luke Bryan,Country,neutral,country,medium
 Amazed,Lonestar,Country,neutral,country,medium
 Boys 'Round Here,Blake Shelton,Country,neutral,country,medium
 Check Yes or No,George Strait,Country,neutral,country,medium
-Christmas in Dixie,Alabama,Country,nostalgia|holiday,country|holiday,medium
+Christmas in Dixie,Alabama,Christmas,nostalgia|holiday,country|holiday,medium
 Dance with Me,Johnny Reid,Country,joy,country,medium
 Desperado,The Eagles,Country,neutral,country,medium
 Don't Take the Girl,Tim McGraw,Country,breakup,country,medium
@@ -111,7 +110,7 @@ Besame Mucho,Andrea Bocelli,Classical/Broadway/Ballads/Oldies,theatrical,showtun
 Best of Me,Michael Buble,Classical/Broadway/Ballads/Oldies,joy|theatrical,showtunes|standards,low
 Beyond the Sea,Robbie Williams,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Biblical,Calum Scott,Classical/Broadway/Ballads/Oldies,devotion|intimacy|vulnerable,contemporary|ballad,medium
-Blue Christmas,Michael Bublé,Classical/Broadway/Ballads/Oldies,nostalgia|holiday,holiday|crooner,medium
+Blue Christmas,Michael Bublé,Christmas,nostalgia|holiday,holiday|crooner,medium
 Boogie Woogie Bugle Boy,Bette Midler,Classical/Broadway/Ballads/Oldies,joy|playful,swing|oldies,high
 Brave,Josh Groban,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Brazil,Frank Sinatra,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
@@ -125,11 +124,11 @@ Candy,Robbie Williams,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|sta
 Caro Mio Ben,Giordani,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Chances Are,Johnny Mathis,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Cheek to Cheek,Frank Sinatra,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
-Christmas (Baby Please Come Home),Michael Bublé,Classical/Broadway/Ballads/Oldies,joy|holiday,holiday|pop,high
+Christmas (Baby Please Come Home),Michael Bublé,Christmas,joy|holiday,holiday|pop,high
 Close Your Eyes,Michael Buble,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Come Dance with Me,Frank Sinatra,Classical/Broadway/Ballads/Oldies,joy|theatrical,showtunes|standards,low
 Come Fly with Me,Michael Buble,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
-Cool Yule,Louis Armstrong,Classical/Broadway/Ballads/Oldies,joy|holiday,jazz|holiday,medium
+Cool Yule,Louis Armstrong,Christmas,joy|holiday,jazz|holiday,medium
 Corner of the Sky,Pippin,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Could It Be Magic,Barry Manilow,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Crazy Little Thing Called Love,Michael Buble,Classical/Broadway/Ballads/Oldies,intimacy|theatrical,showtunes|standards,low
@@ -151,12 +150,12 @@ Fly Me to the Moon,Frank Sinatra,Classical/Broadway/Ballads/Oldies,intimacy|thea
 For Once in My Life,Michael Buble,Classical/Broadway/Ballads/Oldies,nostalgia|theatrical,showtunes|standards,low
 Forever Autumn,Gary Barlow,Classical/Broadway/Ballads/Oldies,devotion|intimacy|theatrical|halloween,showtunes|standards,low
 Forever Now,Michael Bublé,Classical/Broadway/Ballads/Oldies,devotion|family,ballad|crooner,low
-Frosty the Snowman,Michael Bublé,Classical/Broadway/Ballads/Oldies,joy|holiday,holiday|crooner,medium
+Frosty the Snowman,Michael Bublé,Christmas,joy|holiday,holiday|crooner,medium
 Georgia on My Mind,Michael Buble,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Hallelujah,Shrek,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Happier,Ed Sheeran,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Harlem Nocturne,Mel Torme,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
-Have Yourself a Merry Little Christmas,Michael Bublé,Classical/Broadway/Ballads/Oldies,nostalgia|holiday,holiday|crooner,low
+Have Yourself a Merry Little Christmas,Michael Bublé,Christmas,nostalgia|holiday,holiday|crooner,low
 Haven't Met You Yet,Michael Buble,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 "He Ain't Heavy, He's My Brother",The Hollies,Classical/Broadway/Ballads/Oldies,devotion|reflection,ballad|soft_rock,low
 He Aint Heavy He's My Brother,The Hollies,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
@@ -183,7 +182,7 @@ I'm Yours,The Script,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|stan
 I Only Have Eyes for You,Michael Buble,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 I Put a Spell on You,Bette Midler,Classical/Broadway/Ballads/Oldies,theatrical|halloween,showtunes|standards,low
 I Still Call Australia,Peter Allen,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
-I've Got My Love to Keep Me Warm,Dean Martin,Classical/Broadway/Ballads/Oldies,devotion|holiday,jazz|holiday,medium
+I've Got My Love to Keep Me Warm,Dean Martin,Christmas,devotion|holiday,jazz|holiday,medium
 I've Got the World on a String,Michael Buble/Bing Crosby,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 I've Got You Under My Skin,Michael Buble,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 I've Grown Accustomed to Her Face,Dean Martin,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
@@ -194,7 +193,7 @@ Into the Fire,Scarlet Pimpernel,Classical/Broadway/Ballads/Oldies,theatrical,sho
 It Don't Mean a Thing If It Ain't Got That Swing,Tony Bennett & Lady Gaga,Classical/Broadway/Ballads/Oldies,breakup|theatrical,showtunes|standards,low
 It Had to Be You,Barbra Streisand & Michael Buble,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 It's a Beautiful Day,Michael Buble,Classical/Broadway/Ballads/Oldies,joy|theatrical,showtunes|standards,low
-It's the Most Wonderful Time of the Year,Andy Williams,Classical/Broadway/Ballads/Oldies,joy|holiday,holiday|standard,medium
+It's the Most Wonderful Time of the Year,Andy Williams,Christmas,joy|holiday,holiday|standard,medium
 Just in Time,Michael Buble/Tony Bennett,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 La Vie En Rose,Louis Armstrong,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Lady in Red,Chris De Burgh,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
@@ -202,7 +201,7 @@ Leaving on a Jet Plane,John Denver,Classical/Broadway/Ballads/Oldies,theatrical,
 Let's Face the Music and Dance,Frank Sinatra,Classical/Broadway/Ballads/Oldies,joy|theatrical,showtunes|standards,low
 Let's Get Away from It All,Frank Sinatra,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Let There Be Love,Michael Buble/Nat King Cole,Classical/Broadway/Ballads/Oldies,intimacy|theatrical,showtunes|standards,low
-Little Drummer Boy,Pentatonix,Classical/Broadway/Ballads/Oldies,devotion|holiday,vocal|holiday,medium
+Little Drummer Boy,Pentatonix,Christmas,devotion|holiday,vocal|holiday,medium
 Little Shop of Horrors,Little Shop of Horrors,Classical/Broadway/Ballads/Oldies,theatrical|playful|halloween,showtunes|rock,high
 Lost,Michael Buble,Classical/Broadway/Ballads/Oldies,breakup|theatrical,showtunes|standards,low
 LOVE,Nat King Cole,Classical/Broadway/Ballads/Oldies,intimacy|theatrical,showtunes|standards,low
@@ -246,7 +245,7 @@ No Matter What,Callum Scott,Classical/Broadway/Ballads/Oldies,theatrical,showtun
 Nobody but Me,Michael Buble,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Not While I'm Around,Sweeney Todd,Classical/Broadway/Ballads/Oldies,theatrical|halloween,showtunes|standards,low
 Now We Are Free,Hans Zimmer,Classical/Broadway/Ballads/Oldies,intimacy|theatrical,contemporary,low
-O Christmas Tree,Jazzy Christmas,Classical/Broadway/Ballads/Oldies,nostalgia|holiday,jazz|holiday,low
+O Christmas Tree,Jazzy Christmas,Christmas,nostalgia|holiday,jazz|holiday,low
 O Sole Mio,Luciano Pavarotti,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Old Devil Moon,Jamie Cullum,Classical/Broadway/Ballads/Oldies,intimacy|theatrical|halloween,showtunes|standards,low
 On an Evening in Roma,Michael Buble,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
@@ -275,7 +274,7 @@ Risk It All,Bruno Mars,Classical/Broadway/Ballads/Oldies,devotion|intimacy,conte
 River,Josh Groban,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 River Stay Away from My Door,Frank Sinatra,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Rockin Around the Clock,The Comets,Classical/Broadway/Ballads/Oldies,joy|theatrical,showtunes|standards,low
-Santa Baby,Michael Bublé,Classical/Broadway/Ballads/Oldies,playful|holiday,jazz|holiday,medium
+Santa Baby,Michael Bublé,Christmas,playful|holiday,jazz|holiday,medium
 Save the Last Dance,Michael Buble,Classical/Broadway/Ballads/Oldies,joy|theatrical,showtunes|standards,low
 Scarborough Fair,Traditional,Classical/Broadway/Ballads/Oldies,nostalgia|theatrical,standards,low
 Seasons of Love,Rent,Classical/Broadway/Ballads/Oldies,intimacy|theatrical,showtunes|standards,low
@@ -309,7 +308,7 @@ Sweet Caroline,Frank Sinatra,Classical/Broadway/Ballads/Oldies,joy|theatrical,sh
 Thankful,Josh Groban,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 That Old Black Magic,Sammy Davis Jr.,Classical/Broadway/Ballads/Oldies,romance|playful|halloween,jazz|standard,medium
 That's Amore,Dean Martin,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
-That's Christmas to Me,Pentatonix,Classical/Broadway/Ballads/Oldies,devotion|holiday,vocal|holiday,low
+That's Christmas to Me,Pentatonix,Christmas,devotion|holiday,vocal|holiday,low
 That's Life,Michael Buble,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 The 59th Street Bridge Song (Feelin' Groovy),Simon & Garfunkel,Classical/Broadway/Ballads/Oldies,joy|nostalgia,pop_rock,medium
 The Addams Family,TV Theme,Classical/Broadway/Ballads/Oldies,playful|spooky|halloween,tv_theme|novelty,high
@@ -349,12 +348,12 @@ Under the Boardwalk,The Overtones,Classical/Broadway/Ballads/Oldies,joy|nostalgi
 Unforgettable,Nat King Cole,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Vivo per Lei,Andrea Bocelli,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Volare,Dany Brillant,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
-Walking in the Air,Aled Jones,Classical/Broadway/Ballads/Oldies,wonder|holiday,soundtrack|ballad,low
+Walking in the Air,Aled Jones,Christmas,wonder|holiday,soundtrack|ballad,low
 Waving Through a Window,Dear Evan Hanson,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
-We Need a Little Christmas,Glee,Classical/Broadway/Ballads/Oldies,joy|holiday,showtunes|holiday,high
+We Need a Little Christmas,Glee,Christmas,joy|holiday,showtunes|holiday,high
 Weekend in New England,Barry Manilow,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 What a Wonderful World,Michael Bublé,Classical/Broadway/Ballads/Oldies,hope|nostalgia,jazz|standard,low
-What Christmas Means to Me,John Legend,Classical/Broadway/Ballads/Oldies,joy|holiday,soul|holiday,medium
+What Christmas Means to Me,John Legend,Christmas,joy|holiday,soul|holiday,medium
 What I Did for Love,Josh Groban,Classical/Broadway/Ballads/Oldies,intimacy|theatrical,showtunes|standards,low
 What You Own,Rent,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 When a Man Loves a Woman,Percy Sledge,Classical/Broadway/Ballads/Oldies,intimacy|theatrical,showtunes|standards,low
@@ -363,7 +362,7 @@ When You Believe,Leon Jackson/The Prince of Egypt,Classical/Broadway/Ballads/Old
 When You Say You Love Me,Josh Groban,Classical/Broadway/Ballads/Oldies,intimacy|theatrical,showtunes|standards,low
 When You Wish Upon a Star,Linda Ronstadt,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Where or When,Michael Buble,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
-Winter Wonderland,Michael Bublé,Classical/Broadway/Ballads/Oldies,joy|holiday,holiday|crooner,medium
+Winter Wonderland,Michael Bublé,Christmas,joy|holiday,holiday|crooner,medium
 Witchcraft,Frank Sinatra,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 Wonderful Tonight,Michael Buble (Eric Clapton),Classical/Broadway/Ballads/Oldies,intimacy|theatrical,showtunes|standards,low
 Yesterday,The Beatles,Classical/Broadway/Ballads/Oldies,nostalgia|theatrical,showtunes|standards,low
@@ -378,8 +377,7 @@ You'll Never Walk Alone,Josh Groban,Classical/Broadway/Ballads/Oldies,breakup|th
 You Make Me Feel So Young,Michael Buble,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 You Matter to Me,Jason Mraz & Sara Bareilles,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
 You Raise Me Up,Josh Groban,Classical/Broadway/Ballads/Oldies,devotion|theatrical,showtunes|standards,low
-You're a Mean One Mr Grinch,Traditional,Classical/Broadway/Ballads/Oldies,festive,holiday,medium
-"You're a Mean One, Mr. Grinch",Jordan Smith,Classical/Broadway/Ballads/Oldies,playful|holiday,theatrical|holiday,medium
+"You're a Mean One, Mr. Grinch",Jordan Smith,Christmas,playful|holiday,theatrical|holiday,medium
 You're Nobody till Somebody Loves You,Michael Buble/Dean Martin,Classical/Broadway/Ballads/Oldies,intimacy|theatrical,showtunes|standards,low
 You Say,Lauren Daigle,Classical/Broadway/Ballads/Oldies,devotion|empowerment,contemporary,low
 You've Got a Friend in Me,Michael Buble,Classical/Broadway/Ballads/Oldies,theatrical,showtunes|standards,low
@@ -432,7 +430,7 @@ Blue Eyes,Elton John,Pop/Rock/EDM,neutral,pop_rock,high
 Body and Soul,Amy Winehouse / Tony Bennett,Pop/Rock/EDM,neutral,pop_rock,high
 Boulevard of Broke Dreams,Green Day,Pop/Rock/EDM,neutral|halloween,pop_rock,high
 Bridge Over Troubled Water,Simon & Garfunkel,Pop/Rock/EDM,neutral,pop_rock,high
-Bring Me to Life,Evanescence,Pop/Rock/EDM,intense|dark|empowering|halloween,rock|alt_rock,high
+Bring Me to Life,Evanescence,New Songs,intense|dark|empowering|halloween,rock|alt_rock,high
 Broken Wings,Mr Mister,Pop/Rock/EDM,breakup,pop_rock,high
 Brothers in Arms,Dire Straits,Pop/Rock/EDM,neutral,pop_rock,high
 Bye Bye Blackbird,Henderson & Dixon,Pop/Rock/EDM,neutral,pop_rock,high
@@ -533,7 +531,7 @@ Good Times,Chic,Pop/Rock/EDM,joy,pop_rock,high
 Goodbye My Lover,James Blunt,Pop/Rock/EDM,breakup|intimacy,pop_rock,high
 Goodbye Stranger,Supertramp,Pop/Rock/EDM,breakup,pop_rock,high
 Goodbye Yellow Brick Road,Elton John,Pop/Rock/EDM,breakup,pop_rock,high
-Gravedigger,Dave Matthews Band,Pop/Rock/EDM,dark|reflection|storytelling|halloween,folk_rock|rock,low
+Gravedigger,Dave Matthews Band,New Songs,dark|reflection|storytelling|halloween,folk_rock|rock,low
 Gravity,John Mayer,Pop/Rock/EDM,neutral,pop_rock,high
 Greatest Love of All,Whitney Houston,Pop/Rock/EDM,intimacy,pop_rock,high
 Hall of Fame,The Script,Pop/Rock/EDM,empowerment,pop_rock,high
@@ -600,7 +598,7 @@ In the Air Tonight,Phil Collins,Pop/Rock/EDM,dramatic|tension,rock|dramatic,medi
 Invisible Touch,Genesis,Pop/Rock/EDM,neutral,pop_rock,high
 Iris,Goo Goo Dolls,Pop/Rock/EDM,neutral,pop_rock,high
 It Might Be You,Stephen Bishop,Pop/Rock/EDM,neutral,pop_rock,high
-It Never Rains in Southern California,Albert Hammond,Pop/Rock/EDM,breakup,pop_rock,high
+It Never Rains in Southern California,Albert Hammond,New Songs,breakup,pop_rock,high
 It's a Sin,Pet Shop Boys,Pop/Rock/EDM,neutral|halloween,pop_rock,high
 It's My Life,Bon Jovi,Pop/Rock/EDM,neutral,pop_rock,high
 It's Still Rock and Roll to Me,Billy Joel,Pop/Rock/EDM,joy|nostalgia,rock|pop_rock,high
@@ -614,7 +612,7 @@ Just the Two of Us,Bill Withers,Pop/Rock/EDM,neutral,pop_rock,high
 Just the Way You Are,Billy Joel,Pop/Rock/EDM,neutral,pop_rock,high
 Just the Way You Are,Bruno Mars,Pop/Rock/EDM,neutral,pop_rock,high
 Killing Me Softly with His Song,Roberta Flack,Pop/Rock/EDM,neutral,pop_rock,high
-Knockin' on Heaven's Door,Bob Dylan,Pop/Rock/EDM,neutral,pop_rock,high
+Knockin' on Heaven's Door,Bob Dylan,New Songs,neutral,pop_rock,high
 Kyrie,Mr. Mister,Pop/Rock/EDM,empowerment|reflection,rock|new_wave,high
 La Bamba,Los Lobos,Pop/Rock/EDM,neutral,pop_rock,high
 La Isla Bonita,Madonna,Pop/Rock/EDM,neutral,pop_rock,high
@@ -728,7 +726,7 @@ Take It Easy,The Eagles,Pop/Rock/EDM,neutral,pop_rock,high
 Take Me Home,Phil Collins,Pop/Rock/EDM,neutral,pop_rock,high
 Talking to the Moon,Bruno Mars,Pop/Rock/EDM,intimacy,pop_rock,high
 Tears in Heaven,Eric Clapton,Pop/Rock/EDM,breakup,pop_rock,low
-The Closer I Get to You,Donny Hathaway,Pop/Rock/EDM,neutral,pop_rock,high
+The Closer I Get to You,Donny Hathaway,New Songs,neutral,pop_rock,high
 Tell Her About It,Billy Joel,Pop/Rock/EDM,neutral,pop_rock,high
 Thank You for the Music,ABBA,Pop/Rock/EDM,neutral,pop_rock,high
 That's What Friends Are For,Burt Bacharach,Pop/Rock/EDM,neutral,pop_rock,high
@@ -750,7 +748,7 @@ This Is What It Feels Like,Armin van Buuren,Pop/Rock/EDM,neutral,pop_rock,high
 This Love,Maroon5,Pop/Rock/EDM,intimacy,pop_rock,high
 This Train Don't Stop There Anymore,Elton John,Pop/Rock/EDM,breakup,pop_rock,high
 Through the Barricades,Spandau Ballet (Ne-Yo),Pop/Rock/EDM,neutral,pop_rock,high
-Time After Time,Eva Cassidy,Pop/Rock/EDM,neutral,pop_rock,high
+Time After Time,Eva Cassidy,Classical/Broadway/Ballads/Oldies,neutral,pop_rock,high
 Time in a Bottle,Jim Croce,Pop/Rock/EDM,neutral,pop_rock,high
 Tiny Dancer,Elton John,Pop/Rock/EDM,joy,pop_rock,high
 Titanium,Boyce Avenue,Pop/Rock/EDM,neutral,pop_rock,high
@@ -858,8 +856,16 @@ Sleigh Ride,Johnny Mathis,Christmas,festive,holiday,medium
 The Christmas Song (Chestnuts Roasting),Michael Buble,Christmas,festive,holiday,medium
 The Man with the Bag,Jane Monheit,Christmas,festive,holiday,medium
 White Christmas,Michael Buble,Christmas,festive,holiday,medium
-Fever Dream,Alex Warren,Pop/Rock/EDM,devotion|intimacy|yearning,contemporary|pop_rock,medium
-Walking in Memphis,Marc Cohn,Pop/Rock/EDM,warmth|nostalgia|soulful,soul|contemporary|pop_rock,medium
-Play Me,Neil Diamond,Pop/Rock/EDM,romance|devotion|yearning,classic|soft_rock,medium
-The Logical Song,Supertramp,Pop/Rock/EDM,euphoria|nostalgia,classic|pop_rock,high
-Hold My Hand,Lady Gaga,Pop/Rock/EDM,devotion|hope|yearning,pop_rock|contemporary,medium
+Fever Dream,Alex Warren,New Songs,devotion|intimacy|yearning,contemporary|pop_rock,medium
+Walking in Memphis,Marc Cohn,New Songs,warmth|nostalgia|soulful,soul|contemporary|pop_rock,medium
+Play Me,Neil Diamond,New Songs,romance|devotion|yearning,classic|soft_rock,medium
+The Logical Song,Supertramp,New Songs,euphoria|nostalgia,classic|pop_rock,high
+Hold My Hand,Lady Gaga,New Songs,devotion|hope|yearning,pop_rock|contemporary,medium
+Feliz Navidad,Jose Feliciano,Christmas,festive|holiday,holiday,medium
+All I Want for Christmas Is You,Michael Buble,Christmas,festive|joy,holiday,medium
+Christmas Can't Be Very Far Away,Amy Grant,Christmas,festive|nostalgia,holiday,medium
+Happy Holiday / The Holiday Season,Andy Williams,Christmas,festive|joy,holiday|standard,medium
+The More You Give (The More You'll Have),Michael Buble,Christmas,festive|warm,holiday,medium
+What Are You Doing New Year's Eve?,Idina Menzel,Christmas,festive|reflection,holiday|standard,medium
+Rudolph Dinner Party,Parody,Christmas,festive,holiday,medium
+Auld Lang Syne,Traditional,Christmas,festive|reflection,holiday|standard,warm
