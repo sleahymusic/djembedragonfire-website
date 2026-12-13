@@ -1,31 +1,13 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-10",
   "eyebrow": "Song of the Week",
-  "title": "Dual Song Spotlight",
-  "song": "Silent Night",
-  "artist": "Andrea Bocelli",
+  "title": "New Song Spotlight",
+  "song": "Driving Home for Christmas",
+  "artist": "Chris Rea",
   "status": "Coming into the show rotation",
-  "description": "This week's spotlight is “Silent Night” — the hushed, sacred Austrian carol, sung here by Andrea Bocelli with his signature cathedral-bright tenor. It is stillness made into melody: a candlelit hush that fills the room before gently blooming into the full, luminous refrain. In a Djembe set it lands as the night's most reverent moment — pure quiet, pure warmth, everyone holding their breath together.",
-  "songListNote": "Song of the Week — Andrea Bocelli's luminous “Silent Night” joins the request catalog this week, filed under the Christmas category.",
-  "youtubeUrl": "https://www.youtube.com/watch?v=BCZF3C868so",
-  "features": [
-    {
-      "song": "Silent Night",
-      "artist": "Andrea Bocelli",
-      "description": "This week's spotlight is “Silent Night” — the hushed, sacred Austrian carol, sung here by Andrea Bocelli with his signature cathedral-bright tenor. It is stillness made into melody: a candlelit hush that fills the room before gently blooming into the full, luminous refrain. In a Djembe set it lands as the night's most reverent moment — pure quiet, pure warmth, everyone holding their breath together.",
-      "songListNote": "Song of the Week — Andrea Bocelli's luminous “Silent Night” joins the request catalog this week, filed under the Christmas category.",
-      "youtubeUrl": "https://www.youtube.com/watch?v=BCZF3C868so",
-      "videoLabel": "Andrea Bocelli - Silent Night"
-    },
-    {
-      "song": "Must Be Santa",
-      "artist": "Bob Dylan",
-      "description": "The second spotlight this week is Bob Dylan's “Must Be Santa” — the gloriously bonkers polka-rock Christmas romp from Christmas in the Heart. Brass, barroom piano, galloping drums, a singalong chorus and Dylan belting about Santa's reindeer with a grin you can hear. In a Djembe set it's pure high-octane holiday fun: the song that gets everyone stomping and shouting along.",
-      "songListNote": "Second Song of the Week — Bob Dylan's raucous “Must Be Santa” (from Christmas in the Heart) joins the request catalog this week, filed under the Christmas category.",
-      "youtubeUrl": "https://www.youtube.com/watch?v=a8qE6WQmNus",
-      "videoLabel": "Bob Dylan - Must Be Santa (Official Video)"
-    }
-  ],
+  "description": "This week’s spotlight is Chris Rea’s “Driving Home for Christmas” — the 1986 road-trip carol that has quietly become a British Christmas standard. Over a lazy shuffle of brushed drums and tumbling piano, Rea’s husky baritone narrates the long motorway drive home: red tail-lights, cassettes, and “a thousand memories” stacked behind the windscreen. It is warmth with a little weariness in it — the sound of headlights on a cold December road. In a Djembe set it lands as the night’s gentle breather: an easy sway-along that puts everyone in the passenger seat, humming the chorus the whole way home.",
+  "songListNote": "Song of the Week — Chris Rea’s warm 1986 holiday classic “Driving Home for Christmas” joins the request catalog this week, filed under the Christmas category.",
+  "youtubeUrl": "https://www.youtube.com/watch?v=tKAmBAGy1_A",
   "actionLabel": "Browse the full song list",
   "actionHref": "songs.html"
 }
