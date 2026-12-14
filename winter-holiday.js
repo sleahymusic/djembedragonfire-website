@@ -65,15 +65,13 @@
   /* ---------- 2. Garland decor ---------- */
   // Card/box containers that hold content across every page. Match by known
   // class; each gets one garland draped over its top corners. Deduped.
+  // Big page-level boxes only: per-page hero bands and the main full-width
+  // sections. NOT the small inside cards (sample/photo/link/media/booking etc.)
   var GARLAND_SELECTORS = [
-    '.stage-copy', '.stage-portrait',
-    '.reveal-card', '.modern-story', '.modern-contact',
-    '.booking-card', '.review-card', '.sample-card',
-    '.recent-show-card', '.media-card', '.photo-card',
-    '.modern-listen .player-card', '.player-card',
-    '.calendar-card', '.song-card', '.panel',
-    '.page-hero', '.featured-song-panel', '.song-of-week',
-    '.link-card', '.contact-hub-card', '.direct-contact-card', '.approval-card'
+    '.page-hero',            // each page's top hero band
+    '.stage-copy', '.stage-portrait', // index two-column hero
+    '.modern-contact',       // index bottom contact section
+    '.direct-contact-card', '.approval-card' // contact page big sections
   ];
 
   function buildGarland() {
