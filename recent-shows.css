@@ -65,47 +65,6 @@
   background: #030205;
 }
 
-/* Click-to-play launcher: thumbnail + play button; swaps in the iframe on demand. */
-.latest-show-launcher {
-  position: relative;
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-  border-radius: 21px;
-  background: #030205;
-  cursor: pointer;
-}
-.video-frame-wrap .latest-show-launcher {
-  position: absolute;
-  inset: 0;
-  aspect-ratio: auto;
-  border-radius: 0;
-}
-
-/* Safety: a [hidden] element must never be laid out, even with a display rule. */
-.latest-show-launcher[hidden],
-.latest-show-launcher.is-launched,
-.latest-show-video iframe[hidden] {
-  display: none !important;
-}
-.latest-show-launcher img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 260ms ease, filter 260ms ease;
-}
-.latest-show-launcher:hover img,
-.latest-show-launcher:focus-visible img {
-  transform: scale(1.04);
-  filter: brightness(1.08) saturate(1.08);
-}
-.latest-show-launcher:focus-visible {
-  outline: 3px solid var(--gold);
-  outline-offset: 2px;
-}
-
 .latest-show-actions {
   display: flex;
   flex-wrap: wrap;
