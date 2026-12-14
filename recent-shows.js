@@ -72,8 +72,9 @@
   }
 
   function applyLatestShow(show) {
+    const launcher = document.getElementById('latestShowLauncher');
     const frame = document.getElementById('latestShowFrame');
-    if (!frame) return;
+    if (!launcher || !frame) return;
 
     const videoId = youtubeVideoId(show);
     if (!videoId) return;
@@ -83,8 +84,33 @@
     const description = document.getElementById('latestShowDescription');
     const link = document.getElementById('latestShowLink');
 
-    frame.src = youtubeEmbedUrl(show, videoId);
-    frame.title = `${show.title || 'Djembe Dragonfire live show'} replay`;
+    const thumb = document.getElementById('latestShowThumb');
+    if (thumb) {
+      thumb.src = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+      thumb.alt = `${show.title || 'Djembe Dragonfire live show'} replay thumbnail`;
+    }
+
+    const playLabel = `${show.title || 'Djembe Dragonfire live show'} replay`;
+    frame.title = playLabel;
+    launcher.setAttribute('aria-label', `Play the ${playLabel}`);
+    launcher.classList.remove('is-launched');
+
+    let embedUrl = '';
+    function launch() {
+      if (launcher.classList.contains('is-launched')) return;
+      launcher.classList.add('is-launched');
+      frame.src = embedUrl;
+      frame.hidden = false;
+      launcher.hidden = true;
+    }
+    embedUrl = youtubeEmbedUrl(show, videoId);
+    launcher.addEventListener('click', launch);
+    launcher.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        launch();
+      }
+    });
 
     if (title && show.title) title.textContent = show.title;
     if (meta) meta.textContent = showMeta(show);

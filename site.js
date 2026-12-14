@@ -19,6 +19,36 @@ function installStickyHeaderFix() {
 
 installStickyHeaderFix();
 
+// Click-to-play launchers: any element with .latest-show-launcher whose paired
+// (immediately following) hidden iframe has a data-youtube-src swaps the src in
+// on click/Enter — letting us skip loading third-party players until asked.
+// The index latest-show launcher is wired separately by recent-shows.js.
+function installVideoLaunchRescue() {
+  document.querySelectorAll('.latest-show-launcher').forEach((launcher) => {
+    if (launcher.dataset.launchBound === '1') return;
+    launcher.dataset.launchBound = '1';
+
+    const frame = launcher.nextElementSibling;
+    if (!frame || !frame.matches('iframe') || !frame.dataset.youtubeSrc) return;
+
+    const launch = () => {
+      if (launcher.classList.contains('is-launched')) return;
+      launcher.classList.add('is-launched');
+      frame.src = frame.dataset.youtubeSrc;
+      frame.hidden = false;
+      launcher.hidden = true;
+    };
+
+    launcher.addEventListener('click', launch);
+    launcher.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        launch();
+      }
+    });
+  });
+}
+
 function byId(id) {
   return document.getElementById(id);
 }
@@ -275,10 +305,14 @@ function setStreamStatusUi(state, data = {}) {
 
 async function checkLiveStreamStatus() {
   try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 8000);
     const response = await fetch(`${STREAM_STATUS_URL}?t=${Date.now()}`, {
       cache: 'no-store',
-      headers: { accept: 'application/json' }
+      headers: { accept: 'application/json' },
+      signal: controller.signal
     });
+    clearTimeout(timer);
 
     if (!response.ok) throw new Error(`Stream status returned ${response.status}`);
 
@@ -533,10 +567,35 @@ document.addEventListener('ended', event => {
   if (event.target.matches('audio')) setAudioPlayingState();
 }, true);
 
-window.addEventListener('load', () => {
+function startSiteReady() {
+  // Live status and site content don't need to wait for full page load —
+  // start them on DOM readiness so the status resolves promptly.
+  startLiveStreamStatusChecks();
+  loadSiteContent();
+}
+
+function startSiteLoad() {
+  // Per-frame effects and motion rescues can stay until load completes.
   ensureEffectMarkup();
   installAudioMotionRescue();
   setAudioPlayingState();
-  startLiveStreamStatusChecks();
-  loadSiteContent();
-});
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', startSiteReady, { once: true });
+} else {
+  startSiteReady();
+}
+
+window.addEventListener('load', startSiteLoad);
+
+// Click-to-play launchers wired on DOM readiness (after recent-shows sets up
+// the index launcher, which also runs near DOM ready).
+function lateLaunchRescue() {
+  installVideoLaunchRescue();
+}
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', lateLaunchRescue, { once: true });
+} else {
+  lateLaunchRescue();
+}

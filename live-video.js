@@ -11,6 +11,31 @@
   const fallbackUrl = section.dataset.fallbackUrl || '';
   let player = null;
   let isStarting = false;
+  let mpegtsPromise = null;
+
+  // Load the mpegts.js library on demand (only when the user starts live video).
+  const MPEGTS_SRC = 'https://cdn.jsdelivr.net/npm/mpegts.js@1.8.0/dist/mpegts.min.js';
+  function loadMpegts() {
+    if (window.mpegts && typeof window.mpegts.getFeatureList === 'function') {
+      return Promise.resolve(window.mpegts);
+    }
+    if (mpegtsPromise) return mpegtsPromise;
+    mpegtsPromise = new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = MPEGTS_SRC;
+      script.async = true;
+      script.onload = () => {
+        if (window.mpegts && typeof window.mpegts.getFeatureList === 'function') {
+          resolve(window.mpegts);
+        } else {
+          reject(new Error('mpegts.js loaded but unavailable'));
+        }
+      };
+      script.onerror = () => reject(new Error('mpegts.js failed to load'));
+      document.head.appendChild(script);
+    });
+    return mpegtsPromise;
+  }
 
   function setStatus(message, state = '') {
     status.textContent = message;
@@ -79,12 +104,19 @@
     setStatus('Connecting to the VRCDN live video stream…');
 
     try {
-      const canUseMpegTs = window.mpegts
-        && typeof window.mpegts.getFeatureList === 'function'
-        && window.mpegts.getFeatureList().mseLivePlayback;
+      let mpegts = null;
+      try {
+        mpegts = await loadMpegts();
+      } catch (error) {
+        mpegts = null; // fall through to native playback
+      }
+
+      const canUseMpegTs = mpegts
+        && typeof mpegts.getFeatureList === 'function'
+        && mpegts.getFeatureList().mseLivePlayback;
 
       if (canUseMpegTs && streamUrl) {
-        player = window.mpegts.createPlayer({
+        player = mpegts.createPlayer({
           type: 'mpegts',
           isLive: true,
           url: streamUrl
@@ -97,8 +129,8 @@
 
         player.attachMediaElement(video);
 
-        if (window.mpegts.Events && window.mpegts.Events.ERROR) {
-          player.on(window.mpegts.Events.ERROR, () => {
+        if (mpegts.Events && mpegts.Events.ERROR) {
+          player.on(mpegts.Events.ERROR, () => {
             setStatus('The live video is offline or temporarily unavailable. Start the broadcast in OBS, then press Retry.', 'is-error');
             setButton('↻ Retry Live Video');
             isStarting = false;

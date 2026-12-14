@@ -164,7 +164,11 @@
       <p class="eyebrow">Featured Video</p>
       <h2>Djembe Dragonfire video feature</h2>
       <div class="video-frame-wrap">
-        <iframe src="https://www.youtube.com/embed/uib2zwYHBcg" title="Djembe Dragonfire featured video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <div id="featuredVideoLauncher" class="latest-show-launcher" role="button" tabindex="0" aria-label="Play the featured video">
+          <img src="https://i.ytimg.com/vi/uib2zwYHBcg/hqdefault.jpg" alt="Djembe Dragonfire featured video thumbnail" loading="lazy" decoding="async" width="480" height="360" />
+          <span class="recent-show-play" aria-hidden="true">▶</span>
+        </div>
+        <iframe id="featuredFeaturedFrame" src="" data-youtube-src="https://www.youtube.com/embed/uib2zwYHBcg" title="Djembe Dragonfire featured video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen hidden></iframe>
       </div>
       <div class="media-info-grid">
         <article class="media-card">
