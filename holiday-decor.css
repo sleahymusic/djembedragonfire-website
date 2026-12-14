@@ -1,0 +1,105 @@
+/* Djembe Dragonfire — secular winter holiday garland decor.
+   A tasteful evergreen garland draped over the top corners of content cards,
+   with string lights that blink gently (opacity only, GPU-composited) and a
+   hanging ornament. Pure-CSS blink keyframes + a static SVG swag, so it adds
+   almost no cost on Brave/Chromium. Hidden for reduced-motion users. */
+
+.holiday-garland {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  height: 44px;
+  pointer-events: none;
+  overflow: visible;
+  --holiday-garland-svg: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMTIwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjEyMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMmU3ZDRmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMWY1YzM5Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cGF0aCBkPSJNMTAsMTggUTE1MCwtMTAgMzAwLDE0IFE0NTAsMzggNTkwLDE0IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZykiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTEwLDE4IFExNTAsLTEwIDMwMCwxNCBRNDUwLDM4IDU5MCwxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2Y5ZDYzIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iMC41NSIvPgogIDwhLS0gc3RyaW5nIGxpZ2h0cyBhbG9uZyB0aGUgc3dhZyAtLT4KICA8Y2lyY2xlIGN4PSI3MCIgY3k9IjIiIHI9IjYiIGZpbGw9IiNmNmM3NmMiLz4KICA8Y2lyY2xlIGN4PSIxNDAiIGN5PSItNiIgcj0iNiIgZmlsbD0iI2ZmNTI1MiIvPgogIDxjaXJjbGUgY3g9IjIxMCIgY3k9Ii00IiByPSI2IiBmaWxsPSIjMjJkM2VlIi8+CiAgPGNpcmNsZSBjeD0iMzAwIiBjeT0iMTAiIHI9IjYiIGZpbGw9IiNmNmM3NmMiLz4KICA8Y2lyY2xlIGN4PSIzOTAiIGN5PSIxMiIgcj0iNiIgZmlsbD0iI2EwZTg1YyIvPgogIDxjaXJjbGUgY3g9IjQ3MCIgY3k9IjQiIHI9IjYiIGZpbGw9IiNmZjUyNTIiLz4KICA8Y2lyY2xlIGN4PSI1NDAiIGN5PSItMiIgcj0iNiIgZmlsbD0iIzIyZDNlZSIvPgogIDwhLS0gaGFuZ2luZyBvcm5hbWVudHMgYXQgZW5kcyArIGNlbnRlciAtLT4KICA8Zz48Y2lyY2xlIGN4PSIxMCIgY3k9IjMwIiByPSI5IiBmaWxsPSIjYzgxZTNhIi8+PGxpbmUgeDE9IjEwIiB5MT0iMjAiIHgyPSIxMCIgeTI9IjE1IiBzdHJva2U9IiNkOGIzNWEiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz4KICA8Zz48Y2lyY2xlIGN4PSI1OTAiIGN5PSIzMCIgcj0iOSIgZmlsbD0iIzFlN2ZiOCIvPjxsaW5lIHgxPSI1OTAiIHkxPSIyMCIgeDI9IjU5MCIgeTI9IjE1IiBzdHJva2U9IiNkOGIzNWEiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz4KICA8Zz48Y2lyY2xlIGN4PSIzMDAiIGN5PSIyNiIgcj0iOCIgZmlsbD0iI2Y2Yzc2YyIvPjxsaW5lIHgxPSIzMDAiIHkxPSIxOCIgeDI9IjMwMCIgeTI9IjEzIiBzdHJva2U9IiNkOGIzNWEiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz4KPC9zdmc+");
+}
+
+/* The evergreen swag: static SVG (green garland + colored lights + center bow),
+   draped over the top, slightly above the card edge so it reads as hanging. */
+.holiday-garland .holiday-garland-swag {
+  position: absolute;
+  top: -16px;
+  left: 0;
+  right: 0;
+  display: block;
+  height: 44px;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-image: var(--holiday-garland-svg);
+  opacity: 0.92;
+}
+
+/* Blinking string lights strung along the swag line. */
+.holiday-garland .holiday-light {
+  position: absolute;
+  top: 4px;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: radial-gradient(circle at 35% 35%, #fff, var(--holiday-light-c, #f6c76c) 60%, transparent 85%);
+  box-shadow: 0 0 8px var(--holiday-light-c, #f6c76c);
+  opacity: 0.5;
+  will-change: opacity;
+  animation-name: holidayLightBlink;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+.holiday-light:nth-child(2) { left: 12%; --holiday-light-c: #ff5252; animation-duration: 2.2s; animation-delay: -0.4s; }
+.holiday-light:nth-child(3) { left: 30%; --holiday-light-c: #22d3ee; animation-duration: 2.6s; animation-delay: -1.3s; }
+.holiday-light:nth-child(4) { left: 50%; --holiday-light-c: #a0e85c; animation-duration: 2.0s; animation-delay: -0.9s; }
+.holiday-light:nth-child(5) { left: 70%; --holiday-light-c: #f6c76c; animation-duration: 2.8s; animation-delay: -1.8s; }
+.holiday-light:nth-child(6) { left: 88%; --holiday-light-c: #ff5252; animation-duration: 2.4s; animation-delay: -0.6s; }
+
+@keyframes holidayLightBlink {
+  from { opacity: 0.25; }
+  to { opacity: 1; }
+}
+
+/* Hanging ornament at the top-right corner of the card. */
+.holiday-garland .holiday-ornament {
+  position: absolute;
+  top: 6px;
+  right: 14px;
+  width: 12px;
+  height: 14px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 30%, #ffe0e0, var(--holiday-ball-c, #c81e3a) 55%, #7d1023 100%);
+  box-shadow: 0 0 10px rgba(200,30,58,0.45);
+}
+.holiday-garland .holiday-ornament::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  width: 2px;
+  height: 6px;
+  margin-left: -1px;
+  background: #d8b35a;
+}
+
+/* A corner ornament on the top-left for balance on hero cards. */
+.holiday-garland .holiday-ornament-left {
+  right: auto;
+  left: 14px;
+  background: radial-gradient(circle at 32% 30%, #dff1ff, var(--holiday-ball-c, #1e7fb8) 55%, #0e4a6e 100%);
+  box-shadow: 0 0 10px rgba(30,127,184,0.45);
+}
+
+/* Reduce motion: garland stays, but lights stop blinking. */
+@media (prefers-reduced-motion: reduce) {
+  .holiday-light {
+    animation: none !important;
+    opacity: 0.8;
+  }
+}
+
+@media (max-width: 640px) {
+  .holiday-garland { height: 34px; }
+  .holiday-garland .holiday-garland-swag { height: 34px; }
+  .holiday-light { width: 5px; height: 5px; }
+}
