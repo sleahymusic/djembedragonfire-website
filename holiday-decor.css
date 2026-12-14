@@ -21,17 +21,17 @@
    cards (cropped at the bottom via the clip-path on wider boxes). */
 .holiday-garland .holiday-garland-swag {
   position: absolute;
-  top: -8px;
+  top: 0;
   left: 0;
   right: 0;
   display: block;
   height: clamp(96px, 15vw, 150px);
-  background-image: url("images/christmas-garland-optimized.webp");
+  background-image: url("images/christmas-garland-medium.webp");
   background-size: 100% 100%;
   background-repeat: no-repeat;
   background-position: center top;
-  opacity: 0.98;
-  filter: drop-shadow(0 4px 10px rgba(0,0,0,0.35));
+  opacity: 0.86;
+  filter: drop-shadow(0 4px 10px rgba(0,0,0,0.30));
 }
 
 /* Blinking string lights strung along the garland. */
@@ -95,6 +95,6 @@
 }
 
 @media (max-width: 640px) {
-  .holiday-garland .holiday-garland-swag { height: 72px; top: -6px; }
+  .holiday-garland .holiday-garland-swag { height: 64px; top: -6px; background-image: url("images/christmas-garland-mobile.webp"); }
   .holiday-light { width: 6px; height: 6px; }
 }
