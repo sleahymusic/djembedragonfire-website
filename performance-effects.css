@@ -338,3 +338,24 @@
     gap: 0.22rem !important;
   }
 }
+
+/* Winter static stage lights (perf): keep the beams as static decor but stop the
+   sweeping-rotate + haze-drift transforms. Those animated a 900px-perspective,
+   preserve-3d, 13px-blurred 150vh layer on every frame — the main Brave/Chromium
+   lag source. Beams now sit angled but do not move; will-change removed so they
+   are no longer promoted to own composited layers. */
+.home-page .stage-lights {
+  perspective: none !important;
+  transform-style: flat !important;
+}
+.home-page .light-beam {
+  animation: none !important;
+  will-change: auto !important;
+}
+.home-page .stage-lights::before {
+  animation: none !important;
+  will-change: auto !important;
+}
+.home-page.audio-playing .light-beam {
+  animation: none !important;
+}
