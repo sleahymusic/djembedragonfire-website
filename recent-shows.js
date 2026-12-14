@@ -2,14 +2,15 @@
   const DATA_URL = 'data/recent-shows.json';
 
   const FALLBACK_SHOW = Object.freeze({
-    title: 'Djembe Live at The Golden Hour',
-    youtubeTitle: 'Djembe live! Aug 13 2026 Golden Hour',
-    date: 'August 13, 2026',
-    dateISO: '2026-08-13',
-    venue: 'The Golden Hour',
-    youtubeUrl: 'https://www.youtube.com/watch?v=mSJH0aPxFSc',
-    videoId: 'mSJH0aPxFSc',
-    description: 'A full Djembe Dragonfire Golden Hour live performance recorded in Second Life.'
+    title: 'Djembe singing LIVE for the Holidays',
+    youtubeTitle: 'Djembe singing LIVE for the Holidays',
+    date: 'December 13, 2026',
+    dateISO: '2026-12-13',
+    venue: 'Holiday Show',
+    youtubeUrl: 'https://www.youtube.com/watch?v=KJW5lQvYhbA&t=164',
+    videoId: 'KJW5lQvYhbA',
+    startSeconds: 164,
+    description: 'A Djembe Dragonfire live holiday performance recorded in Second Life.'
   });
 
   function youtubeVideoId(show) {
