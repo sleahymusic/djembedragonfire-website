@@ -1,0 +1,88 @@
+/* Djembe Dragonfire — secular winter holiday snow layer.
+   Pure-CSS falling snow. Only transform + opacity are animated so the browser
+   composites them on the GPU — much lighter for Brave/Chromium than per-frame
+   JS. pointer-events:none so it never blocks clicks. Skipped entirely for
+   users who prefer reduced motion. */
+
+.winter-snow-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000; /* above everything, but clicks pass through */
+  pointer-events: none;
+  overflow: hidden;
+  contain: strict;
+  visibility: hidden;
+}
+
+.js .winter-snow-layer {
+  visibility: visible;
+}
+
+.winter-snowflake {
+  position: absolute;
+  top: -2rem;
+  left: 0;
+  border-radius: 999px;
+  background: radial-gradient(circle at 35% 35%, rgba(255,255,255,0.98), rgba(230,240,255,0.72) 55%, rgba(255,255,255,0.10) 78%);
+  opacity: 0;
+  will-change: transform, opacity;
+  animation-name: winterSnowFall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes winterSnowFall {
+  0% {
+    transform: translate3d(var(--drift-start, 0vw), -4vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  6% {
+    opacity: var(--flake-opacity, 0.85);
+  }
+  92% {
+    opacity: var(--flake-opacity, 0.85);
+  }
+  100% {
+    transform: translate3d(var(--drift-end, 2vw), 104vh, 0) rotate(var(--spin, 280deg));
+    opacity: 0;
+  }
+}
+
+/* Gentle wind sway trades off against a straight fall for variety. */
+@keyframes winterSnowFallSway {
+  0% {
+    transform: translate3d(0, -4vh, 0);
+    opacity: 0;
+  }
+  6% {
+    opacity: var(--flake-opacity, 0.85);
+  }
+  50% {
+    transform: translate3d(var(--sway-mid, 3vw), 50vh, 0);
+  }
+  92% {
+    opacity: var(--flake-opacity, 0.85);
+  }
+  100% {
+    transform: translate3d(var(--sway-end, -2vw), 104vh, 0);
+    opacity: 0;
+  }
+}
+
+.winter-snowflake.sway {
+  animation-name: winterSnowFallSway;
+}
+
+/* Hide snow on heavy-RAM-constrained, tiny, or landscape-fast scenes. */
+@media (prefers-reduced-motion: reduce) {
+  .winter-snow-layer,
+  .winter-snowflake {
+    display: none !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .winter-snow-layer {
+    opacity: 0.7;
+  }
+}
