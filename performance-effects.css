@@ -359,3 +359,10 @@
 .home-page.audio-playing .light-beam {
   animation: none !important;
 }
+
+/* Winter: the rising ambient particles are removed so only the falling snow
+   animates. The layer is hidden (markup kept intact, reversible); the CSS-only
+   snow layer in winter-holiday.css is untouched. */
+.home-page .ambient-particles {
+  display: none !important;
+}
