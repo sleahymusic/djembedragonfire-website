@@ -1,89 +1,74 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+
+<html data-look="ember" data-snow="on" data-lights="on" lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Song List | Djembe Dragonfire</title>
-  <meta name="description" content="Browse Djembe Dragonfire's searchable Second Life performance song list by song, artist, genre, mood, and theme." />
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="contemporary.css" />
-  <link rel="stylesheet" href="winter-holiday.css" />
-  <link rel="stylesheet" href="holiday-decor.css?v=20261214c" />
-</head>
-<body>
-  <div class="stage-lights" aria-hidden="true">
-    <span class="light-beam beam-one"></span>
-    <span class="light-beam beam-two"></span>
-    <span class="light-beam beam-three"></span>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Song List | Djembe Dragonfire</title>
+<meta content="Browse Djembe Dragonfire's searchable Second Life performance song list by song, artist, genre, mood, and theme." name="description"/>
+<link href="styles.css" rel="stylesheet"/>
+<link href="contemporary.css" rel="stylesheet"/>
+
+
+<link href="stage-preview.css?v=5" rel="stylesheet"/></head>
+<body class="preview-body"><div aria-hidden="true" class="preview-stage"></div><div aria-hidden="true" class="stage-beams"><i></i><i></i><i></i></div><div aria-hidden="true" class="preview-snow"></div><a class="skip" href="#previewMain">Skip to content</a><header class="artist-header">
+  <div class="artist-header-inner">
+    <a class="artist-brand" href="index.html" aria-label="Djembe Dragonfire, home">
+      <span class="artist-medallion" aria-hidden="true">DD</span>
+      <span class="artist-wordmark"><strong>Djembe Dragonfire</strong><small>Live vocals in Second Life</small></span>
+    </a>
+    <button type="button" class="artist-menu-toggle" aria-controls="artistMenu" aria-expanded="false">
+      <span class="artist-menu-glyph" aria-hidden="true"></span><span>Menu</span>
+    </button>
+    <nav class="artist-nav-links" id="artistMenu" aria-label="Main navigation"><a href="index.html#shows">Shows</a><a href="media.html">Music &amp; Replays</a><a href="songs.html" aria-current="page">Songbook</a><a href="about.html">About</a><a href="contact.html" class="artist-booking">Booking</a></nav>
   </div>
+</header>
 
-  <header class="site-header">
-    <a class="brand" href="index.html">Djembe Dragonfire</a>
-    <nav aria-label="Main navigation">
-      <a href="index.html#listen">Listen</a>
-      <a href="index.html#about">About</a>
-      <a href="index.html#shows">Shows</a>
-      <a href="songs.html">Song List</a>
-      <a href="links.html">Links</a>
-      <a href="media.html">Media</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="page-hero">
-      <p class="eyebrow">Browse the music</p>
-      <h1>Song List</h1>
-      <p class="lead">Search the catalog by title, artist, genre, mood, or theme. Use Help Me Choose, browse favorites, and send a live request when a song feels right.</p>
-    </section>
+<main class="preview-main" id="previewMain">
+<section class="page-hero draped preview-section-drape"><div class="swag section-swag" aria-hidden="true"><i class="bulb" style="--x:7%;--y:27%;--delay:-1.2s"></i><i class="bulb" style="--x:23%;--y:32%;--delay:-2.1s"></i><i class="bulb" style="--x:43%;--y:38%;--delay:-0.6s"></i><i class="bulb" style="--x:60%;--y:36%;--delay:-1.8s"></i><i class="bulb" style="--x:77%;--y:31%;--delay:-0.17s"></i><i class="bulb" style="--x:93%;--y:28%;--delay:-2.66s"></i></div>
+<p class="eyebrow">Browse the music</p>
+<h1>Song List</h1>
+<p class="lead">Search the catalog by title, artist, genre, mood, or theme. Use Help Me Choose, browse favorites, and send a live request when a song feels right.</p>
+<p class="preview-note">Search by title or artist, try Help Me Choose, or save a favorite. Live requests open the live song list.</p></section>
+<section class="section song-browser draped preview-section-drape"><div class="swag section-swag" aria-hidden="true"><i class="bulb" style="--x:7%;--y:27%;--delay:-1.2s"></i><i class="bulb" style="--x:23%;--y:32%;--delay:-2.1s"></i><i class="bulb" style="--x:43%;--y:38%;--delay:-0.6s"></i><i class="bulb" style="--x:60%;--y:36%;--delay:-1.8s"></i><i class="bulb" style="--x:77%;--y:31%;--delay:-0.17s"></i><i class="bulb" style="--x:93%;--y:28%;--delay:-2.66s"></i></div>
+<div class="featured-song-panel">
+<p class="eyebrow">Song of the Week</p>
+<div class="song-of-week" id="songOfWeek"></div>
+</div>
+<div class="choice-panel">
+<p class="eyebrow">Help Me Choose</p>
+<h2>What kind of song are you hoping for?</h2>
+<div aria-label="Song mood shortcuts" class="choice-buttons" id="choiceButtons"></div>
+</div>
+<div class="favorites-panel">
+<p class="eyebrow">Your Favorites</p>
+<div class="favorite-songs" id="favoriteSongs"></div>
+</div>
+<div class="browser-toolbar">
+<div>
+<label class="search-label" for="songSearch">Main search</label>
+<input class="search-input" id="songSearch" placeholder="Search title or artist..." type="search"/>
+</div>
+<div>
+<label class="search-label" for="moodFilter">Mood / theme</label>
+<select class="search-input" id="moodFilter">
+<option value="">All moods and themes</option>
+</select>
+</div>
+</div>
+<div class="active-choice" hidden="" id="activeChoice"></div>
+<div aria-label="Song genres" class="genre-tabs" id="genreTabs"></div>
+<div class="song-meta"><span id="songCount"></span></div>
+<div aria-live="polite" class="song-results" id="songResults"></div>
+</section>
+</main>
 
-    <section class="section song-browser">
-      <div class="featured-song-panel">
-        <p class="eyebrow">Song of the Week</p>
-        <div id="songOfWeek" class="song-of-week"></div>
-      </div>
 
-      <div class="choice-panel">
-        <p class="eyebrow">Help Me Choose</p>
-        <h2>What kind of song are you hoping for?</h2>
-        <div id="choiceButtons" class="choice-buttons" aria-label="Song mood shortcuts"></div>
-      </div>
-      <div class="favorites-panel">
-        <p class="eyebrow">Your Favorites</p>
-        <div id="favoriteSongs" class="favorite-songs"></div>
-      </div>
 
-      <div class="browser-toolbar">
-        <div>
-          <label class="search-label" for="songSearch">Main search</label>
-          <input id="songSearch" class="search-input" type="search" placeholder="Search title or artist..." />
-        </div>
-        <div>
-          <label class="search-label" for="moodFilter">Mood / theme</label>
-          <select id="moodFilter" class="search-input">
-            <option value="">All moods and themes</option>
-          </select>
-        </div>
-      </div>
 
-      <div id="activeChoice" class="active-choice" hidden></div>
-      <div id="genreTabs" class="genre-tabs" aria-label="Song genres"></div>
-      <div class="song-meta"><span id="songCount"></span></div>
-      <div id="songResults" class="song-results" aria-live="polite"></div>
-    </section>
-  </main>
 
-  <footer class="site-footer">
-    <p>&copy; <span id="year"></span> Djembe Dragonfire. All rights reserved.</p>
-  </footer>
 
-  <script src="songs.js"></script>
-  <script src="song-of-week.js"></script>
-  <script src="song-additions.js"></script>
-  <script src="site.js"></script>
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
-  <script src="winter-holiday.js?v=20261214d"></script>
-</body>
+
+<footer class="preview-footer"><span>© 2026 Djembe Dragonfire</span><a href="links.html">Links &amp; friends</a><a href="about.html#reviews">Audience notes</a></footer><script defer="" src="songs-preview.js"></script><script defer="" src="song-additions.js"></script><script defer="" src="song-of-week.js"></script><script defer="" src="song-request-bridge.js?b=1"></script><script defer="" src="stage-preview.js?v=5"></script></body>
 </html>
